@@ -1,0 +1,24 @@
+body {
+    background-color: #fbf8f8;
+  }
+  .carousel-item {
+    height: 500px;
+    background-color: #e1e1e1;
+    }
+  .carousel-item img {
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+  }
+ 
+  #backBtn {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    z-index: 1050;
+
+  }
+  
+  
+
+     
